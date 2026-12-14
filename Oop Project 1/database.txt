@@ -1,0 +1,7 @@
+=== USERS (USER|username|password|role) ===
+USER|admin|admin123|ADMIN
+USER|adnan|123|USER
+USER|Nafiz|12345678|USER
+
+=== BOOKINGS (BOOKING|id|user|package|guests|base|discount%|final|payment|status) ===
+BOOKING|BK2130|Nafiz|Wedding Ceremony|100|150000.0|100.0|0.0|bKash|Approved
